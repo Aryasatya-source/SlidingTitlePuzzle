@@ -1,6 +1,7 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
-from solver import SearchLimitError, generate_solvable_board, solve_puzzle
+from helper import SearchLimitError, generate_solvable_board
+from solver import solve_puzzle
 
 
 app = Flask(__name__)
