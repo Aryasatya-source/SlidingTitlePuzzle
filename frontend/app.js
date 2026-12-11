@@ -186,7 +186,6 @@ function generateSolvableBoardLocal() {
   }
 
   // Untuk 4x4 & 5x5: acak dengan langkah mundur legal dari Goal State
-  // Dijamin 100% solvable & menjaga kedalaman langkah tetap realistis untuk demo AI
   const shuffleMoves = gridSize === 4 ? 18 : 20;
   let arr;
   do {
